@@ -12,7 +12,7 @@ Connect over Wi-Fi or USB tethering, then select the system-wide microphone in y
 | **Windows** | **Android** |
 | :---: | :---: |
 | Windows 10 or 11 · x64 | Android 10 or newer |
-| **[Download SwiftConnect-v3.3.2.exe](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect-v3.3.2.exe)** | **[Download SwiftConnect-v3.3.2.apk](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect-v3.3.2.apk)** |
+| **[Download SwiftConnect-v3.4.1.exe](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect-v3.4.1.exe)** | **[Download SwiftConnect-v3.4.1.apk](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect-v3.4.1.apk)** |
 <!-- swiftconnect-downloads:end -->
 
 [Latest release and release notes](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest) · [All releases](https://github.com/Lavender-05/SwiftConnect-Releases/releases) · [Setup and troubleshooting](HELP.md)
